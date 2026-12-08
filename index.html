@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Premier Global Packaging &amp; Premier Polymer Packaging | Lagos, Nigeria</title>
-<meta name="description" content="Premier Global Packaging Limited and Premier Polymer Packaging Limited, a leading packaging solution provider in Nigeria and West Africa: flexible laminates, woven sacks, protected cultivation films and recycled granules. FSSC 22000 certified.">
+<title>Polypack Global Industries Limited | Woven Sack Manufacturer, Lagos, Nigeria</title>
+<meta name="description" content="Polypack Global Industries Limited manufactures high-quality polypropylene woven sacks in Gbagada, Lagos: BOPP printed rice bags, flour and semolina bags, fertiliser bags with liners, detergent bags and block-bottom cement sacks, on BSW (Austria) production lines.">
 <meta name="theme-color" content="#06140f">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Premier Global Packaging &amp; Premier Polymer Packaging">
-<meta property="og:description" content="Leading packaging solution provider in Nigeria and West Africa: flexible laminates, woven sacks, protected cultivation films and recycled granules. FSSC 22000 certified.">
-<meta property="og:image" content="https://manojkurapati.github.io/Pgil_Ppil/assets/img/flexible-package-manufacturer-in-african-continents.webp">
+<meta property="og:title" content="Polypack Global Industries Limited: Woven Sacks Made in Nigeria">
+<meta property="og:description" content="Polypropylene woven sacks for rice, flour, sugar, fertiliser, cement and detergent, made in Gbagada, Lagos on 84 looms running 24 hours a day, six days a week.">
+<meta property="og:image" content="https://manojkurapati.github.io/Pgil_Ppil/assets/pgil/looms-hall.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Premier Global Packaging Limited","alternateName":"Premier Polymer Packaging Limited","description":"Leading packaging solution provider in Nigeria and West Africa.","email":"info@premierpolypacks.com","telephone":"+2348051111213","address":{"@type":"PostalAddress","streetAddress":"Plot 1, Block A, Gbagada Industrial Estate","addressLocality":"Lagos","addressCountry":"NG"}}</script>
-<link rel="icon" href="assets/img/premier-polypack-icon-192x192.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Polypack Global Industries Limited","description":"Manufacturer of polypropylene woven sacks in Lagos, Nigeria.","foundingDate":"2013-06","email":"info@premierpolypacks.com","telephone":"+2348051111213","address":{"@type":"PostalAddress","streetAddress":"Plot 1, Block A, Gbagada Industrial Estate","addressLocality":"Lagos","addressCountry":"NG"}}</script>
+<link rel="icon" href="assets/img/logo-icon.png">
 <script>
   /* set theme before paint to avoid a flash */
   (function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t})();
@@ -458,13 +458,89 @@
     .contact>*{min-width:0}
     .info a,.info div{overflow-wrap:anywhere}
   }
-  @media (max-width:360px){.logo small{letter-spacing:.06em}.logo{gap:9px}.logo-badge{width:38px;height:38px}}
+  @media (max-width:360px){.logo small{letter-spacing:.06em;font-size:10px!important}.logo{gap:9px}.logo-badge{width:38px;height:38px}}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.fade-up,h1 .w>span{opacity:1!important;transform:none!important}}
+
+  /* ===== Polypack Global additions ===== */
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+  .facts div{padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(8px);transition:border-color .3s,transform .3s}
+  .facts div:hover{border-color:var(--line-hi);transform:translateY(-3px)}
+  .facts small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--g);text-transform:uppercase;margin-bottom:2px}
+  .facts b{font-size:15px}
+  .objectives{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}
+
+  /* process stepper */
+  .process{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:60px}
+  .process::before{content:"";position:absolute;top:28px;left:5%;right:5%;height:2px;background:var(--line)}
+  .process .bar{position:absolute;top:28px;left:5%;height:2px;width:0;background:var(--grad);box-shadow:0 0 12px var(--glow-g);transition:width 2.2s var(--ease) .3s}
+  .process.in .bar{width:90%}
+  .pstep{position:relative;text-align:center;padding:0 6px}
+  .pstep .dot{width:58px;height:58px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--line-hi);color:var(--g);font-family:var(--mono);font-weight:700;position:relative;z-index:1;transition:transform .5s var(--ease),background .5s,color .5s,box-shadow .5s}
+  .process.in .pstep .dot{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 0 0 8px var(--bg),0 10px 30px -8px var(--glow-g)}
+  [data-theme="dark"] .process.in .pstep .dot{color:#03140c}
+  .pstep:nth-child(2) .dot{transition-delay:.4s}.pstep:nth-child(3) .dot{transition-delay:.8s}.pstep:nth-child(4) .dot{transition-delay:1.2s}.pstep:nth-child(5) .dot{transition-delay:1.6s}.pstep:nth-child(6) .dot{transition-delay:2s}
+  .pstep:hover .dot{transform:scale(1.12) rotate(-8deg)}
+  .pstep h4{font-size:17px;margin-bottom:8px}
+  .pstep p{color:var(--muted);font-size:13.5px;line-height:1.55}
+  .pstep .spec{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--g);background:color-mix(in srgb,var(--g) 7%,transparent)}
+
+  /* facility cards with photo switcher */
+  .fac .fi{height:240px;background:#0d1612}
+  .fac .fi img{position:absolute;inset:0;opacity:0;transition:opacity .6s,transform 1s var(--ease)}
+  .fac .fi img.on{opacity:1}
+  .thumbs{display:flex;gap:6px;padding:10px 12px 0}
+  .thumbs button{width:46px;height:36px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:none;opacity:.6;transition:opacity .3s,border-color .3s}
+  .thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--g)}
+  .thumbs img{width:100%;height:100%;object-fit:cover}
+  .fac table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13px}
+  .fac td{padding:7px 0;border-top:1px dashed var(--line);vertical-align:top}
+  .fac td:first-child{color:var(--muted);width:44%;padding-right:10px}
+  .fac td:last-child{font-weight:600}
+
+  /* printed samples wall */
+  .samples{columns:4 220px;column-gap:16px;margin-top:46px}
+  .sample{break-inside:avoid;margin-bottom:16px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;position:relative;cursor:zoom-in;transition:transform .45s var(--ease),box-shadow .45s}
+  .sample:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:var(--card-shadow),0 0 0 1px var(--line-hi)}
+  .sample img{width:100%;transition:transform .9s var(--ease)}
+  .sample:hover img{transform:scale(1.04)}
+  .sample span{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;padding:6px 10px;border-radius:999px;background:rgba(6,20,15,.78);color:#c9ffe6;backdrop-filter:blur(6px)}
+  .lightbox{position:fixed;inset:0;z-index:200;background:rgba(3,10,7,.9);backdrop-filter:blur(8px);display:none;place-items:center;padding:30px;cursor:zoom-out}
+  .lightbox.open{display:grid;animation:lbin .35s var(--ease)}
+  @keyframes lbin{from{opacity:0}}
+  .lightbox img{max-width:min(1000px,94vw);max-height:86vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:lbzoom .45s var(--ease)}
+  @keyframes lbzoom{from{transform:scale(.9)}}
+  .lightbox p{color:#dfffee;text-align:center;margin-top:12px;font-family:var(--mono);font-size:12px;letter-spacing:.14em}
+
+  /* team */
+  .team{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+  .team-photo{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--card-shadow);position:relative}
+  .team-photo img{width:100%;transition:transform 1.2s var(--ease)}
+  .team-photo:hover img{transform:scale(1.04)}
+
+  @media (max-width:1100px){.objectives{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:980px){
+    .process{grid-template-columns:1fr;gap:0;margin-top:40px}
+    .process::before{left:28px;right:auto;top:0;bottom:0;width:2px;height:auto}
+    .process .bar{left:28px;top:0;width:2px!important;height:0;transition:height 2.2s var(--ease) .3s}
+    .process.in .bar{height:100%}
+    .pstep{display:grid;grid-template-columns:58px 1fr;gap:18px;text-align:left;padding:0 0 26px}
+    .pstep .dot{margin:0}
+    .team{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .facts{grid-template-columns:1fr}
+    .objectives{grid-template-columns:1fr}
+    .samples{columns:2 140px;column-gap:10px}
+    .sample{margin-bottom:10px;border-radius:12px}
+    .sample span{font-size:11px;padding:4px 8px;left:6px;bottom:6px;letter-spacing:.06em}
+    .facts small,.hud small,.logo small,.stat .l{font-size:11px}
+    .fac .fi{height:210px}
+  }
 </style>
 </head>
 <body>
 
-<div id="loader"><div class="ld"><div class="ld-logo"><img src="assets/img/premier-polypack-icon-192x192.png" alt=""></div><div class="ld-bar"><i></i></div></div></div>
+<div id="loader"><div class="ld"><div class="ld-logo"><img src="assets/img/logo-icon.png" alt=""></div><div class="ld-bar"><i></i></div></div></div>
 <div id="progress"></div>
 <canvas id="net"></canvas>
 <div class="aurora"></div>
@@ -472,17 +548,17 @@
 
 <header id="top">
   <nav>
-    <a href="#" class="logo" aria-label="Premier Packaging Group home">
-      <span class="logo-badge"><img src="assets/img/premier-polypack-icon-192x192.png" alt="Premier logo"></span>
-      <span>PREMIER<small>PACKAGING GROUP</small></span>
+    <a href="#" class="logo" aria-label="Polypack Global Industries Limited home">
+      <span class="logo-badge"><img src="assets/img/logo-icon.png" alt="Polypack Global logo"></span>
+      <span>POLYPACK GLOBAL<small>INDUSTRIES LIMITED</small></span>
     </a>
     <div class="nav-links" id="links">
       <a href="#about">About</a>
       <a href="#products">Products</a>
+      <a href="#process">Process</a>
       <a href="#facilities">Facilities</a>
-      <a href="#industries">Industries</a>
-      <a href="#quality">Quality</a>
-      <a href="#sustainability">Sustainability</a>
+      <a href="#customers">Customers</a>
+      <a href="#team">Team</a>
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-right">
@@ -500,45 +576,44 @@
   <!-- ================= HERO ================= -->
   <div class="hero" style="position:relative">
     <div>
-      <span class="tag fade-up"><i></i>FSSC 22000 CERTIFIED · LAGOS, NIGERIA</span>
-      <h1 id="h1">Leading packaging solution provider in <span class="grad-text">Nigeria &amp; West Africa.</span></h1>
-      <p class="lead fade-up" style="transition-delay:.5s"><b>Premier Global Packaging Limited</b> and <b>Premier Polymer Packaging Limited</b> help great products reach more people with flexible laminates, woven sacks, agricultural films and recycled granules.</p>
+      <span class="tag fade-up"><i></i>WOVEN SACK MANUFACTURER · GBAGADA, LAGOS</span>
+      <h1 id="h1">Strong woven sacks, <span class="grad-text">made in Nigeria</span> for West Africa.</h1>
+      <p class="lead fade-up" style="transition-delay:.5s"><b>Polypack Global Industries Limited</b> makes high-quality polypropylene woven sacks for rice, flour, sugar, fertiliser, cement, detergent and other agricultural and industrial products, on modern BSW (Austria) production lines.</p>
       <div class="typed-wrap fade-up" style="transition-delay:.6s">&gt; we make <span class="typed" id="typed"></span></div>
       <div class="hero-cta fade-up" style="transition-delay:.7s">
         <a href="#products" class="btn btn-primary magnetic">Explore Products →</a>
         <a href="#contact" class="btn btn-ghost magnetic">Request a Quote</a>
       </div>
       <div class="hero-badges fade-up" style="transition-delay:.85s">
-        <div class="hb"><span class="ic">10</span><div><b>10-colour</b><span>Rotogravure printing</span></div></div>
-        <div class="hb"><span class="ic">✓</span><div><b>FSSC 22000 v6</b><span>Food-safety certified</span></div></div>
-        <div class="hb"><span class="ic">♻</span><div><b>In-house</b><span>Recycling lines</span></div></div>
+        <div class="hb"><span class="ic">84</span><div><b>84 looms</b><span>BSW &amp; Lohia</span></div></div>
+        <div class="hb"><span class="ic">6</span><div><b>6-colour</b><span>Roll-to-roll printing</span></div></div>
+        <div class="hb"><span class="ic">24</span><div><b>24 hours</b><span>Six days a week</span></div></div>
       </div>
     </div>
     <div class="stage fade-up" style="transition-delay:.4s" aria-hidden="true">
       <div class="ring r3"></div><div class="ring r1"></div><div class="ring r2"></div>
       <div class="float"><div class="cube-wrap" id="cubeWrap">
         <div class="cube">
-          <div class="face f1"><img src="assets/img/bopp-laminated-roll.webp" alt=""></div>
-          <div class="face f2"><img src="assets/img/pp-woven-bag-laminated-01.webp" alt=""></div>
-          <div class="face f3"><img src="assets/img/printed-pouches-1.webp" alt=""></div>
-          <div class="face f4"><img src="assets/img/block-bottom-pp-woven-bag-02.webp" alt=""></div>
-          <div class="face f5"><img src="assets/img/polyester-laminated-roll.webp" alt=""></div>
-          <div class="face f6"><img src="assets/img/fibc-bulk-bag.webp" alt=""></div>
+          <div class="face f1"><img src="assets/pgil/bag-fertiliser-wacot.webp" alt=""></div>
+          <div class="face f2"><img src="assets/pgil/bag-flour.webp" alt=""></div>
+          <div class="face f3"><img src="assets/img/pp-woven-bag-laminated-01.webp" alt=""></div>
+          <div class="face f4"><img src="assets/pgil/bag-detergent.webp" alt=""></div>
+          <div class="face f5"><img src="assets/img/block-bottom-pp-woven-bag-02.webp" alt=""></div>
+          <div class="face f6"><img src="assets/pgil/bag-fertiliser-golden.webp" alt=""></div>
         </div>
       </div></div>
       <div class="cube-shadow"></div>
-      <div class="hud h1">PRINT SPEED<b>450 m/min</b></div>
-      <div class="hud h2">FILM GAUGE<b>20–200 µm</b></div>
-      <div class="hud h3">QUALITY<b>● FSSC 22000</b></div>
+      <div class="hud h1">LOOM SPEED<b>1000 ppm</b></div>
+      <div class="hud h2">TAPE DENIER<b>650–2300 D</b></div>
+      <div class="hud h3">IN PRODUCTION<b>● SINCE 2013</b></div>
     </div>
     <div class="scroll-ind"><i></i></div>
   </div>
 
-  <!-- ================= CLIENTS ================= -->
+  <!-- ================= CUSTOMERS STRIP ================= -->
   <div class="clients">
-    <div class="clients-title">TRUSTED BY LEADING BRANDS ACROSS NIGERIA</div>
+    <div class="clients-title">PRINTING SACKS FOR LEADING BRANDS</div>
     <div class="track" id="t1"></div>
-    <div class="track rev" id="t2"></div>
   </div>
 
   <!-- ================= ABOUT ================= -->
@@ -546,53 +621,33 @@
     <div class="about">
       <div>
         <div class="eyebrow reveal">About Us</div>
-        <h2 class="reveal">Helping great products <span class="grad-text">reach more people.</span></h2>
-        <p class="reveal">Premier is a trusted name in the packaging industry, with a strong drive to produce quality products. We are one of the leading producers of distinctive packaging designs with great aesthetics. Our wide range of products meets the many needs of our customers, and our work rests on innovation and cutting-edge technology.</p>
-        <p class="reveal">We use high-quality raw materials in every packaging product we make. Our flexible packaging is built on barrier lamination, which keeps packed contents fresh all the way to the point of use.</p>
-        <div class="companies">
-          <div class="co reveal"><small>01 · FLEXIBLE PACKAGING</small><b>Premier Global Packaging Limited</b><span>Flexible laminates, rotogravure printing, lamination and pouches for food, beverage and FMCG brands.</span></div>
-          <div class="co ind reveal"><small>02 · POLYMER PACKAGING</small><b>Premier Polymer Packaging Limited</b><span>Woven sacks, FIBC bulk bags, agricultural films and recycled granules.</span></div>
+        <h2 class="reveal">A home-grown alternative to <span class="grad-text">imported sacks.</span></h2>
+        <p class="reveal">Polypack Global Industries Limited has manufactured polypropylene woven sacks at Gbagada Industrial Estate, Lagos, since June 2013. Our sacks carry commodities such as rice, sugar, wheat, flour, fertiliser, cocoa and cement across Nigeria and West Africa.</p>
+        <p class="reveal">We chose brand-new machinery and state-of-the-art technology to produce high-quality bags at speed. That lets us meet local demand and replace imports, giving brand owners a competitive, home-grown option. Encouraged by that success, we continue to expand our capacity.</p>
+        <div class="facts">
+          <div class="reveal"><small>Location</small><b>Plot 1, Block A, Gbagada Industrial Estate, Lagos</b></div>
+          <div class="reveal"><small>Type of business</small><b>Manufacturing</b></div>
+          <div class="reveal"><small>In production since</small><b>June 2013</b></div>
+          <div class="reveal"><small>Operating hours</small><b>24 hours, six days a week</b></div>
         </div>
       </div>
       <div class="about-visual reveal right">
-        <div class="av-img av-1"><img src="assets/img/flexible-package-manufacturer-in-african-continents.webp" alt="Flexible packaging rolls and pouches made by Premier"></div>
-        <div class="av-img av-2"><img src="assets/img/heliostar-2.webp" alt="Windmöller &amp; Hölscher Heliostar rotogravure press"></div>
-        <div class="av-badge"><b>10</b><span>COLOUR PRINTING</span></div>
+        <div class="av-img av-1"><img src="assets/pgil/looms-hall.webp" alt="Rows of BSW circular looms in our Gbagada plant"></div>
+        <div class="av-img av-2"><img src="assets/pgil/tape-tiratex.webp" alt="BSW TiraTex 1600 tape extrusion line"></div>
+        <div class="av-badge"><b><span id="yrs">13</span>+</b><span>YEARS OF SACK MAKING</span></div>
       </div>
     </div>
 
     <div class="vm">
-      <div class="vm-card reveal left"><div class="eyebrow">Our Vision</div><h3>To be one of the best packaging companies in the world.</h3><p>We aim to get there by satisfying customers with excellent products and services. We put extra effort into sustainable packaging with innovative designs, at competitive prices that keep pace with what our customers need.</p></div>
-      <div class="vm-card ind reveal right"><div class="eyebrow">Our Mission</div><h3>Quality, safe and innovative packaging, delivered.</h3><p>To manufacture and deliver high-quality, environmentally safe packaging with innovative designs and excellent service, and to build long-lasting partnerships with our customers and employees.</p></div>
+      <div class="vm-card reveal left"><div class="eyebrow">Our Vision</div><h3>To lead in total packaging solutions.</h3><p>We aim to be a leading provider of complete packaging solutions and one of the top players in West Africa. We will get there with state-of-the-art facilities, world-class practices and a customer-focused approach.</p></div>
+      <div class="vm-card ind reveal right"><div class="eyebrow">Our Mission</div><h3>Packaging that is easier, faster and friendlier.</h3><p>We use our creativity and eye for design to make packaging easier, faster, more efficient and more user-friendly. By extending the shelf life of perishable products, we also help conserve resources.</p></div>
     </div>
-    <div class="values">
-      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><b>Customer First</b><span>Quality products at a fair price, and we listen to your feedback.</span></div>
-      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div><b>Innovation</b><span>We keep investing in advanced machinery and the latest technology.</span></div>
-      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M20 10A8 8 0 0 0 6 5.3L4 10M4 14a8 8 0 0 0 14 4.7L20 14"/></svg></div><b>Flexibility</b><span>Our team adapts roles, hours and location to what the work needs.</span></div>
-      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2 1-3.8 3-4.4 2 .6 3 2.4 3 4.4"/></svg></div><b>Teamwork</b><span>Building trust and harmony so creativity can thrive.</span></div>
-      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><b>Improvement</b><span>A transparent culture that recognises and rewards merit.</span></div>
-    </div>
-  </section>
-
-  <!-- ================= MD MESSAGE ================= -->
-  <section style="padding-top:0">
-    <div class="md reveal zoom">
-      <div class="md-photo"><img src="assets/img/mds-message.webp" alt="Asoke Kumar Das, Managing Director"></div>
-      <div>
-        <div class="eyebrow">Word from our Director</div>
-        <blockquote style="margin-top:26px">Growth for me has never been just a dream. With the support of a brilliant team, we have built an industry favourite, guided by good manufacturing practice, stringent quality standards and loyal customer care.</blockquote>
-        <p>Our goal is to give customers high-quality packaging, delivered on schedule. I assure every potential customer that you will be impressed by our dedication and drive to satisfy you. We owe every success to our faithful customers and employees.</p>
-        <div class="sig"><i></i><div><b>Asoke Kumar Das</b><span>MANAGING DIRECTOR</span></div></div>
-      </div>
-    </div>
-    <div class="mgmt" id="management">
-      <div class="mgmt-img reveal left"><img src="assets/img/premier-polypack-director-board.webp" alt="Premier management team in a board meeting" loading="lazy"></div>
-      <div>
-        <div class="eyebrow reveal">Management</div>
-        <h2 class="reveal">Diverse perspectives, <span class="grad-text">shared values.</span></h2>
-        <p class="reveal">Our management team brings diverse perspectives, skills and expertise that drive the company's success. The team has deep knowledge of the business and the key risks it faces.</p>
-        <p class="reveal">They also mentor our managers in creating and growing value, while upholding our firm commitment to ethics and values.</p>
-      </div>
+    <div class="objectives">
+      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7 9 18l-5-5"/></svg></div><b>Easy to use</b><span>Packaging that is easy to open, use and dispose of.</span></div>
+      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 11l5-5 5 5M12 6v12"/><path d="M4 20h16"/></svg></div><b>Honest partnerships</b><span>Long-term relationships with customers built on honest work.</span></div>
+      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></div><b>Precision quality</b><span>High-precision, productive machines and testing equipment.</span></div>
+      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><b>Planned processes</b><span>Careful procedures so every detail of the product is right.</span></div>
+      <div class="val reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div><b>Constant innovation</b><span>Ongoing research to develop products around client needs.</span></div>
     </div>
   </section>
 
@@ -600,12 +655,29 @@
   <section id="products">
     <div class="center">
       <div class="eyebrow reveal">Our Products</div>
-      <h2 class="reveal">Packaging that's <span class="grad-text">fit for purpose,</span> sustainable by design.</h2>
-      <p class="sub reveal">We produce and distribute recyclable laminates, woven sacks (including bulk storage bags and polypropylene bags) and protected cultivation films. We also offer a dedicated range for the feed and agriculture industry.</p>
+      <h2 class="reveal">A sack for <span class="grad-text">every commodity.</span></h2>
+      <p class="sub reveal">Laminated or plain, printed in up to six colours, stitched or block-bottom. Every sack is built to your size, weight and artwork.</p>
       <div class="tabs reveal" id="tabs"><span class="tab-pill" id="pill"></span></div>
     </div>
     <p class="cat-desc center" id="catDesc" style="margin-left:auto;margin-right:auto"></p>
     <div class="products" id="grid"></div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section id="process">
+    <div class="center">
+      <div class="eyebrow reveal">How We Make It</div>
+      <h2 class="reveal">From polymer granule to <span class="grad-text">finished sack.</span></h2>
+      <p class="sub reveal">Every sack passes through five controlled stages under one roof.</p>
+    </div>
+    <div class="process reveal" id="proc">
+      <span class="bar"></span>
+      <div class="pstep"><div class="dot">01</div><div><h4>Tape Extrusion</h4><p>Polypropylene and calcium carbonate are melted at 240–260 °C, cast through a T-die, quenched, slit into tapes, stretched in a hot-air oven and annealed.</p><span class="spec">650–2300 denier</span></div></div>
+      <div class="pstep"><div class="dot">02</div><div><h4>Weaving</h4><p>Tapes become warp and weft on circular looms, weaving tubular fabric to your width and construction. Rolls of 2,000–2,500 m go to the next stage.</p><span class="spec">1000 picks / min</span></div></div>
+      <div class="pstep"><div class="dot">03</div><div><h4>Lamination</h4><p>Our BSW ecoTex line coats the fabric on both sides in a single pass for strength and moisture protection.</p><span class="spec">Double-sided, 1 pass</span></div></div>
+      <div class="pstep"><div class="dot">04</div><div><h4>Printing</h4><p>Six-colour roll-to-roll flexographic printing, with corona treatment for sharp print and strong ink adhesion.</p><span class="spec">50–120 cm repeat</span></div></div>
+      <div class="pstep"><div class="dot">05</div><div><h4>Conversion</h4><p>Block-bottom valve sacks, patch making, automatic cutting and stitching, then hydraulic baling for dispatch.</p><span class="spec">Ready to fill</span></div></div>
+    </div>
   </section>
 
   <!-- ================= FACILITIES ================= -->
@@ -613,99 +685,51 @@
     <div class="fac-head">
       <div>
         <div class="eyebrow reveal">Our Facilities</div>
-        <h2 class="reveal">Production boosted by <span class="grad-text">advanced technology.</span></h2>
-        <p class="sub reveal">World-class lines from Windmöller &amp; Hölscher, BSW, NGR and EREMA. We print bulk packaging with eye-catching designs and offer personalised packaging, with strong content protection and easy handling, storage and transport.</p>
-      </div>
-      <div class="fac-groups reveal" id="facGroups">
-        <button class="fg on" data-g="all">All</button>
-        <button class="fg" data-g="flex">Flexible</button>
-        <button class="fg" data-g="woven">Woven Sack</button>
-        <button class="fg" data-g="rec">Recycling</button>
+        <h2 class="reveal">Brand-new <span class="grad-text">BSW Austria</span> machinery.</h2>
+        <p class="sub reveal">State-of-the-art lines for high-quality bags at speed. Tap the thumbnails to see our own plant.</p>
       </div>
     </div>
-    <div class="facilities">
-      <article class="fac reveal tilt" data-g="flex"><div class="fi"><img src="assets/img/bsw-blown-film-line.webp" alt="Blown film line" loading="lazy"><span class="kind">FLEXIBLE</span></div><div class="fb"><h4>Blown Film</h4><p>Everything from simple mono-layer film to complex multi-layer structures for industrial, consumer, barrier, medical and agricultural packaging.</p><ul><li>Triple-layer lines</li><li>20–200 microns</li><li>Auto thickness control</li><li>Gravimetric feed</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="flex"><div class="fi"><img src="assets/img/heliostar-2.webp" alt="Windmöller &amp; Hölscher rotogravure press" loading="lazy"><span class="kind">FLEXIBLE</span></div><div class="fb"><h4>Rotogravure Printing</h4><p>Windmöller &amp; Hölscher rotogravure presses for crisp, vibrant, high-definition print, in matte or gloss finishes.</p><ul><li>10 colours at once</li><li>Up to 450 m/min</li><li>Auto-registration</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="flex"><div class="fi"><img src="assets/img/triplex-combi-vertical.webp" alt="Triplex lamination machine" loading="lazy"><span class="kind">FLEXIBLE</span></div><div class="fb"><h4>Lamination</h4><p>Bonds two or more film layers into one composite laminate, for strength, protection, durability, airtight sealing and longer shelf life.</p><ul><li>Customised structures</li><li>Leak-proof seals</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="flex"><div class="fi"><img src="assets/img/slitting-machine.webp" alt="Slitting machine" loading="lazy"><span class="kind">FLEXIBLE</span></div><div class="fb"><h4>Slitting Machines</h4><p>High-speed, high-precision slitting with flush-cut winding. Rolls are cut to the sizes the customer specifies.</p><ul><li>Min. slit 25 mm</li><li>76 / 152 mm cores</li><li>Reel OD up to 800 mm</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="flex"><div class="fi"><img src="assets/img/rewinding-machine.webp" alt="Rewinding machine" loading="lazy"><span class="kind">FLEXIBLE</span></div><div class="fb"><h4>Support Equipment</h4><p>Doctoring and editing machines separate flagged defects from good material, so only quality material leaves the plant. Rewinders correct winding defects.</p><ul><li>Doctoring / editing</li><li>Rewinding</li><li>Core cutting</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="woven"><div class="fi"><img src="assets/img/tape-extrusion.webp" alt="BSW tape extrusion line" loading="lazy"><span class="kind">WOVEN SACK</span></div><div class="fb"><h4>Tape Extrusion</h4><p>BSW tape extrusion lines make high-quality woven tapes for a range of weaves, colours, widths and thicknesses.</p><ul><li>BSW lines</li><li>Custom tape specs</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="woven"><div class="fi"><img src="assets/img/bsw-loom.webp" alt="BSW circular loom" loading="lazy"><span class="kind">WOVEN SACK</span></div><div class="fb"><h4>Circular Looms</h4><p>Advanced BSW circular looms weave fabric in many sizes for food, fertiliser, animal feed and seed packaging.</p><ul><li>Production data recording</li><li>Many fabric sizes</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="woven"><div class="fi"><img src="assets/img/bsw-lamination.webp" alt="BSW lamination line" loading="lazy"><span class="kind">WOVEN SACK</span></div><div class="fb"><h4>Woven Lamination</h4><p>High-speed BSW coating lines for woven fabric and paper, built on a modular design.</p><ul><li>Modular concept</li><li>Fabric &amp; paper coating</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="woven"><div class="fi"><img src="assets/img/bsw-printing.webp" alt="BSW printing press" loading="lazy"><span class="kind">WOVEN SACK</span></div><div class="fb"><h4>Woven Sack Printing</h4><p>BSW printing presses deliver high print quality and productivity for woven bags.</p><ul><li>Multi-colour</li><li>Networked production</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="woven"><div class="fi"><img src="assets/img/bsw-convertex.webp" alt="BSW Convertex block bottom line" loading="lazy"><span class="kind">WOVEN SACK</span></div><div class="fb"><h4>Convertex</h4><p>An automatic block-bottom valve-bag line that makes sacks able to withstand extreme transport and handling conditions.</p><ul><li>Block-bottom valve bags</li><li>Maximum speed</li></ul></div></article>
-      <article class="fac reveal tilt" data-g="rec"><div class="fi"><img src="assets/img/environmental-sustainability-in-packaging-industry.webp" alt="Recycling" loading="lazy"><span class="kind">RECYCLING</span></div><div class="fb"><h4>NGR NXT:GRAN &amp; EREMA RegrindPro</h4><p>We recycle production waste back into high-quality raw material, and EREMA RegrindPro + Refresher technology turns post-consumer plastics into food-contact-compliant pellets.</p><ul><li>Zero-loss regrind</li><li>Food-grade recycling</li></ul></div></article>
-    </div>
+    <div class="facilities" id="facs"></div>
   </section>
 
   <!-- ================= STATS ================= -->
   <section style="padding-top:20px;padding-bottom:40px">
     <div class="stats reveal" id="stats">
-      <div class="stat"><div class="v grad-text" data-count="10">0</div><div class="l">Colours printed at once</div></div>
-      <div class="stat"><div class="v grad-text" data-count="450">0</div><div class="l">Metres per minute</div></div>
-      <div class="stat"><div class="v grad-text" data-count="18">0</div><div class="l">Product lines</div></div>
-      <div class="stat"><div class="v grad-text" data-count="30">0</div><div class="l">Leading brands served</div></div>
+      <div class="stat"><div class="v grad-text" data-count="84">0</div><div class="l">Circular looms</div></div>
+      <div class="stat"><div class="v grad-text" data-count="1000">0</div><div class="l">Picks per minute</div></div>
+      <div class="stat"><div class="v grad-text" data-count="6">0</div><div class="l">Print colours</div></div>
+      <div class="stat"><div class="v grad-text" data-count="2013">0</div><div class="l">In production since</div></div>
     </div>
   </section>
 
   <!-- ================= INDUSTRIES ================= -->
   <section id="industries">
     <div class="eyebrow reveal">Industries</div>
-    <h2 class="reveal">Packaging for <span class="grad-text">every shelf</span> and supply chain.</h2>
+    <h2 class="reveal">Packaging for Nigeria's <span class="grad-text">key commodities.</span></h2>
     <p class="sub reveal">Tap an industry to see how we serve it.</p>
     <div class="industries" id="inds"></div>
   </section>
 
-  <!-- ================= QUALITY ================= -->
-  <section id="quality">
-    <div class="quality">
-      <div>
-        <div class="eyebrow reveal">Quality &amp; Certification</div>
-        <h2 class="reveal">Quality and food safety are part of <span class="grad-text">our promise.</span></h2>
-        <p class="sub reveal">A strict quality management system covers everything from raw material to finished product, for both food and non-food packaging.</p>
-        <div class="q-hl">
-          <div class="reveal"><span class="ck">✓</span><span><b>FSSC 22000 Version 6</b>: food safety certification audited by Bureau Veritas, recognised under GFSI.</span></div>
-          <div class="reveal"><span class="ck">✓</span><span><b>SEDEX member</b>: ethical trade evaluated through SMETA audits.</span></div>
-          <div class="reveal"><span class="ck">✓</span><span><b>Regulated by SON &amp; NAFDAC</b>: the Standards Organisation of Nigeria and the National Agency for Food and Drug Administration and Control.</span></div>
-        </div>
-        <div class="certs">
-          <div class="cert reveal"><img src="assets/certs/fssc.jpg" alt="FSSC 22000"></div>
-          <div class="cert reveal"><img src="assets/certs/iso22000.jpg" alt="ISO 22000"></div>
-          <div class="cert reveal"><img src="assets/certs/sedex.jpg" alt="Sedex"></div>
-          <div class="cert reveal"><img src="assets/certs/son-a.jpg" alt="Standards Organisation of Nigeria"></div>
-          <div class="cert reveal"><img src="assets/certs/sgs.jpg" alt="SGS"></div>
-          <div class="cert reveal"><img src="assets/certs/intertek.jpg" alt="Intertek"></div>
-        </div>
-      </div>
-      <div class="tests reveal right">
-        <div class="scan"></div>
-        <h4>Tested before it ships</h4>
-        <p>Online and offline checks run at every stage: printing, blown film, lamination and slitting. Every package goes through strict quality and food-safety tests:</p>
-        <div class="tl">
-          <span>Seal integrity</span><span>Seal strength</span><span>Bond strength</span><span>Dart impact</span><span>Coefficient of friction</span><span>Spectrophotometer colour</span><span>Optical density</span><span>Adhesion</span><span>Organoleptic</span><span>Burst strength</span><span>Tear strength</span><span>Thickness / GSM</span><span>Size &amp; dimension</span><span>Unwind direction (PIFA)</span><span>Microbial load</span><span>Overall migration</span>
-        </div>
-      </div>
+  <!-- ================= CUSTOMERS / SAMPLES ================= -->
+  <section id="customers">
+    <div class="center">
+      <div class="eyebrow reveal">Our Prime Customers</div>
+      <h2 class="reveal">Printed for <span class="grad-text">leading brands.</span></h2>
+      <p class="sub reveal">Multinationals and leading Nigerian companies trust us with their bags. Tap any sample to enlarge it.</p>
     </div>
+    <div class="samples" id="samples"></div>
   </section>
 
-  <!-- ================= SUSTAINABILITY ================= -->
-  <section id="sustainability">
-    <div class="center">
-      <div class="eyebrow reveal">Sustainability</div>
-      <h2 class="reveal">Less waste. More reuse. <span class="grad-text">Responsible growth.</span></h2>
-      <p class="sub reveal">Our packaging is environmentally safe, with world-class solutions that include sustainable waste management.</p>
-    </div>
-    <div class="eco">
-      <div class="eco-card reveal"><div class="ei"><img src="assets/img/environmental-sustainability-in-packaging-industry.webp" alt="Hands holding a globe" loading="lazy"></div><div class="eb"><h4>Environmental</h4><p>We are committed to reducing waste. We run full life-cycle assessments to understand each product's environmental impact, not just what it is made of.</p></div></div>
-      <div class="eco-card reveal"><div class="ei"><img src="assets/img/social-sustainability-in-packaging-industry.webp" alt="Two hands holding a heart" loading="lazy"></div><div class="eb"><h4>Social</h4><p>We regularly review how we engage with workers, suppliers, customers and the local community. We weigh four factors in sustainable packaging: cost, sustainability, performance and sortability.</p></div></div>
-      <div class="eco-card reveal"><div class="ei"><img src="assets/img/pe-roll-new.webp" alt="Recyclable film rolls" loading="lazy"></div><div class="eb"><h4>Circular Recycling</h4><p>Production waste is regranulated and fed back into production. Post-consumer plastic is recycled into food-contact-compliant pellets.</p></div></div>
-    </div>
-    <div class="policies">
-      <div class="pol reveal"><b>Environment</b>Compliant waste management and energy-efficient technology.</div>
-      <div class="pol reveal"><b>Health &amp; Safety</b>Safe, hygienic workplace, with RO-treated drinking water.</div>
-      <div class="pol reveal"><b>Human Rights</b>No forced or child labour. Freedom of association and a living wage.</div>
-      <div class="pol reveal"><b>Business Ethics</b>Zero tolerance for bribery, corruption and money laundering.</div>
-      <div class="pol reveal"><b>Quality</b>A robust QMS that meets regulatory and customer standards.</div>
+  <!-- ================= TEAM ================= -->
+  <section id="team">
+    <div class="team">
+      <div class="team-photo reveal left"><img src="assets/pgil/key-team.webp" alt="The Polypack Global key team at the Gbagada plant" loading="lazy"></div>
+      <div>
+        <div class="eyebrow reveal">Our Key Team</div>
+        <h2 class="reveal">The people who keep <span class="grad-text">the looms running.</span></h2>
+        <p class="sub reveal">Our experienced team runs production around the clock, from tape extrusion to the final bale. Each customer's specification is planned, checked and delivered with care.</p>
+        <div class="hero-cta reveal"><a href="#contact" class="btn btn-primary magnetic">Talk to our team →</a></div>
+      </div>
     </div>
   </section>
 
@@ -714,12 +738,13 @@
     <div class="contact reveal zoom">
       <div>
         <div class="eyebrow">Contact Us</div>
-        <h2>Let's package your <span class="grad-text">next success.</span></h2>
-        <p class="sub">We'd like to hear from you. Contact us for a quotation, or with any suggestion to improve our service.</p>
+        <h2>Let's make your <span class="grad-text">next sack.</span></h2>
+        <p class="sub">Send us your commodity, bag size, quantity and artwork, and we'll come back with a quotation.</p>
         <div class="info">
           <a href="https://maps.google.com/?q=Gbagada+Industrial+Estate+Lagos" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div style="all:unset"><small>Our Location</small>Plot 1, Block A, Gbagada Industrial Estate, Lagos, Nigeria</div></a>
           <a href="tel:+2348051111213"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div style="all:unset"><small>Phone</small>+234 805 111 1213</div></a>
           <a href="mailto:info@premierpolypacks.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><div style="all:unset"><small>Email</small>info@premierpolypacks.com</div></a>
+          <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div style="all:unset"><small>Production hours</small>24 hours a day, six days a week</div></div>
         </div>
         <div class="map"><iframe title="Map: Gbagada Industrial Estate, Lagos" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Gbagada%20Industrial%20Estate%2C%20Lagos&z=14&output=embed"></iframe></div>
       </div>
@@ -732,16 +757,20 @@
           <div class="field"><input id="co" placeholder=" "><label for="co">Company</label></div>
           <div class="field"><input id="ph" placeholder=" "><label for="ph">Phone (+234)</label></div>
         </div>
-        <div class="field">
-          <select id="pr">
-            <option>Flexible Laminates (rolls &amp; pouches)</option>
-            <option>Woven Sacks &amp; FIBC Bags</option>
-            <option>Protected Cultivation Films</option>
-            <option>Recycled Granules</option>
-            <option>Not sure / Multiple</option>
-          </select><label for="pr">Product interest</label>
+        <div class="row">
+          <div class="field">
+            <select id="pr">
+              <option>Rice &amp; grain bags</option>
+              <option>Flour &amp; semolina bags</option>
+              <option>Fertiliser bags (with liner)</option>
+              <option>Detergent bags</option>
+              <option>Cement / block-bottom sacks</option>
+              <option>Other / not sure</option>
+            </select><label for="pr">Sack type</label>
+          </div>
+          <div class="field"><input id="qty" placeholder=" "><label for="qty">Quantity (bags / month)</label></div>
         </div>
-        <div class="field"><textarea id="msg" placeholder=" "></textarea><label for="msg">Tell us about your product, quantities and timeline</label></div>
+        <div class="field"><textarea id="msg" placeholder=" "></textarea><label for="msg">Bag size, weight, lamination, print colours…</label></div>
         <button class="btn btn-primary magnetic" type="submit" style="justify-self:start">Send Request →</button>
         <div class="ok" id="ok">✓ Your email app has opened with your request. Just press send.</div>
       </form>
@@ -752,20 +781,21 @@
 <footer>
   <div class="fgrid">
     <div>
-      <a href="#" class="logo" style="margin-bottom:16px"><span class="logo-badge"><img src="assets/img/premier-polypack-icon-192x192.png" alt=""></span><span style="color:var(--text)">PREMIER<small>PACKAGING GROUP</small></span></a>
-      <p>Premier Global Packaging Limited &amp; Premier Polymer Packaging Limited. A leading packaging solution provider in Nigeria and West Africa.</p>
+      <a href="#" class="logo" style="margin-bottom:16px"><span class="logo-badge"><img src="assets/img/logo-icon.png" alt=""></span><span style="color:var(--text)">POLYPACK GLOBAL<small>INDUSTRIES LIMITED</small></span></a>
+      <p>Polypropylene woven sacks made in Gbagada, Lagos, for Nigeria and West Africa.</p>
     </div>
-    <div><h5>COMPANY</h5><a href="#about">About Us</a><a href="#about">Vision &amp; Mission</a><a href="#management">Management</a><a href="#quality">Certification</a><a href="#sustainability">Company Policy</a></div>
-    <div><h5>PRODUCTS</h5><a href="#products" data-tab="0">Flexible Laminates</a><a href="#products" data-tab="1">Woven Sack</a><a href="#products" data-tab="2">Protected Cultivation</a><a href="#products" data-tab="3">Recycled Granule</a></div>
-    <div><h5>FACILITIES</h5><a href="#facilities">Flexible</a><a href="#facilities">Woven Sack</a><a href="#facilities">Recycling</a><a href="#quality">Quality Assurance</a></div>
+    <div><h5>COMPANY</h5><a href="#about">About Us</a><a href="#about">Vision &amp; Mission</a><a href="#team">Key Team</a><a href="#customers">Customers</a></div>
+    <div><h5>PRODUCTS</h5><a href="#products" data-tab="0">Rice &amp; Grain Bags</a><a href="#products" data-tab="1">Flour &amp; Semolina</a><a href="#products" data-tab="3">Fertiliser Bags</a><a href="#products" data-tab="4">Cement &amp; Industrial</a></div>
+    <div><h5>FACILITIES</h5><a href="#process">Our Process</a><a href="#facilities">Tape Lines</a><a href="#facilities">Looms</a><a href="#facilities">Printing &amp; Conversion</a></div>
     <div><h5>CONTACT</h5><p>Plot 1, Block A, Gbagada Industrial Estate, Lagos</p><a href="tel:+2348051111213">+234 805 111 1213</a><a href="mailto:info@premierpolypacks.com">info@premierpolypacks.com</a></div>
   </div>
   <div class="fbottom">
-    <span><span class="flag"><i></i><i></i><i></i></span>© <span id="yr"></span> Premier Global Packaging Ltd &amp; Premier Polymer Packaging Ltd. All rights reserved.</span>
-    <span>Made in Nigeria · Built for Africa</span>
+    <span><span class="flag"><i></i><i></i><i></i></span>© <span id="yr"></span> Polypack Global Industries Limited. All rights reserved.</span>
+    <span>Proudly made in Nigeria</span>
   </div>
 </footer>
 
+<div class="lightbox" id="lb" role="dialog" aria-label="Enlarged sample"><div><img id="lbImg" alt=""><p id="lbCap"></p></div></div>
 <button class="totop" id="totop" aria-label="Back to top"><svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="24" id="ring"/></svg>↑</button>
 
 <script>
@@ -773,24 +803,34 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- data ---------- */
-const CLIENTS=[['arla','Arla'],['aspira','Aspira'],['cadbury','Cadbury'],['chellaram','Chellarams'],['conserveria','CAL Conserveria'],['crown-flour-mills','Crown Flour Mills'],['dangote','Dangote'],['dufil','Dufil'],['eco-supreme2','Eko Supreme'],['fmn','FMN'],['freisland','FrieslandCampina'],['henkel','Henkel'],['honeywell','Honeywell Flour Mills'],['idl','Intercontinental Distillers'],['indomie','Indomie'],['mr-chef','Mr. Chef'],['ndl','Nigeria Distilleries'],['nestle-cwa','Nestlé'],['olam','Olam'],['power-oil','Power Oil'],['primera-foods','Primera Foods'],['procter','Procter & Gamble'],['promasidor','Promasidor'],['pz-cussons','PZ Cussons'],['pz-wilmar','PZ Wilmar'],['royal-foods','Royal Food & Drinks'],['stallion','Stallion'],['tolaram','Tolaram Group'],['uniliver','Unilever'],['wacot-rice','Wacot Rice']];
+const CLIENTS=[['stallion','Stallion'],['uniliver','Unilever'],['procter','Procter & Gamble'],['honeywell','Honeywell Flour Mills'],['crown-flour-mills','Crown Flour Mills'],['wacot-rice','Wacot'],['dangote','Dangote']];
+const P='assets/pgil/',O='assets/img/';
 const CATS=[
-  {name:'Flexible Laminates',desc:'Barrier-laminated flexible packaging, rotogravure printed in up to 10 colours, keeps contents fresh and makes them stand out on the shelf.',items:[['BOPP Laminated Roll','bopp-laminated-roll'],['PE Roll','pe-roll-new'],['Polyester Laminated Roll','polyester-laminated-roll'],['Printed Pouches','printed-pouches-1']]},
-  {name:'Woven Sack',desc:'Strong polypropylene woven packaging for rice, flour, grains, feed, fertiliser and other bulk goods. Laminated, lined, block-bottom or bulk FIBC.',items:[['Block Bottom PP Woven Bag','block-bottom-pp-woven-bag-02'],['BOPP Laminated Woven Sack Bag','bopp-laminated-woven-sack-bag-a'],['FIBC Bulk Bag','fibc-bulk-bag'],['PP Multi-Filament Yarn','pp-multi-filament-yarn-a'],['PP Woven Bag (Laminated)','pp-woven-bag-laminated-01'],['PP Woven Bag (Non-Laminated)','pp-woven-bag-non-laminated-a'],['PP Woven Bag with Liner','pp-woven-bag-with-liner-a'],['PP Woven Fabric','pp-woven-fabric-a']]},
-  {name:'Protected Cultivation',desc:'Agricultural films and nets that protect crops, save water and boost yields, for Nigerian farmers and agribusinesses.',items:[['Ginger Shade Net','ginger-shade-net'],['Greenhouse Cover','greenhouse-cover-5'],['Mulching Film','mulching-film-3'],['Pond Lining Film','pon-lining-film-7']]},
-  {name:'Recycled Granule',desc:'High-quality granules recycled from production waste, closing the loop on plastic packaging.',items:[['PE / BOPP / PET Recycled Granules',null],['PP Recycled Granules',null]]}
+  {name:'Rice & Grain',desc:'BOPP-printed and laminated woven bags that make rice and grain brands stand out, and stay strong through stacking and transport.',items:[['BOPP Printed Rice Bags',P+'bag-rice-bopp.webp'],['BOPP Laminated Woven Sacks',O+'bopp-laminated-woven-sack-bag-a.webp'],['Laminated PP Woven Bags',O+'pp-woven-bag-laminated-01.webp'],['Non-Laminated PP Woven Bags',O+'pp-woven-bag-non-laminated-a.webp']]},
+  {name:'Flour & Semolina',desc:'Clean, brightly printed bags for flour, semolina and baking mixes, from 10 kg retail packs to 50 kg sacks.',items:[['Flour Bags (50 kg)',P+'bag-flour.webp'],['Semolina Bags (10 kg)',P+'bag-semolina.webp'],['Block-Bottom Flour Sacks',O+'block-bottom-pp-woven-bag-02.webp']]},
+  {name:'Detergent',desc:'Durable printed woven bags for detergent brands, including bale bags that bundle retail packs for distribution.',items:[['Detergent Bags',P+'bag-detergent.webp'],['Detergent Bale Bags',P+'bag-detergent-2.webp']]},
+  {name:'Fertiliser',desc:'Heavy-duty 50 kg fertiliser bags with inner liners that keep moisture out. They are printed with nutrient content and handling instructions.',items:[['Fertiliser Bags with Inner Liner',P+'bag-fertiliser-liner.webp'],['NPK Fertiliser Bags',P+'bag-fertiliser-wacot.webp'],['PP Woven Bags with Liner',O+'pp-woven-bag-with-liner-a.webp'],['Printed NPK Bags',P+'bag-fertiliser-magic-2.webp'],['Branded Fertiliser Bags',P+'bag-fertiliser-fgn.webp'],['NPK 20:10:10 Bags',P+'bag-fertiliser-golden.webp']]},
+  {name:'Cement & Industrial',desc:'Block-bottom valve sacks made on our BSW Convertex line, used for cement, flour and many other industries, plus woven fabric rolls.',items:[['Block-Bottom Valve Sacks',O+'block-bottom-pp-woven-bag-02.webp'],['PP Woven Fabric Rolls',O+'pp-woven-fabric-a.webp']]}
+];
+const FACS=[
+  {kind:'EXTRUSION',title:'Tape Lines',text:'Two tape extrusion lines make tapes in a range of deniers, widths and colours.',imgs:[P+'tape-tiratex.webp',P+'tape-line-1.webp',P+'tape-line-2.webp',O+'tape-extrusion.webp'],specs:[['Lines','2: BSW TiraTex 1600 and Lohia (Deuotech 1400)'],['Film width','1,500 mm (BSW), 1,320 mm (Lohia)'],['Denier','650–2,300 D'],['Tape width','2–5 mm'],['Tape thickness','40–130 microns']]},
+  {kind:'WEAVING',title:'Circular Looms',text:'84 circular looms weave tubular fabric to each customer’s width and mesh.',imgs:[P+'looms-hall.webp',P+'looms-2.webp',O+'bsw-loom.webp'],specs:[['Looms','72 × BSW Advance 850, 12 × Lohia Nova 6'],['Fabric width','30–79 cm (without gusset)'],['Weaving mesh','As specified by the customer'],['Weft bobbins','6 shuttles'],['Speed','1,000 picks per minute']]},
+  {kind:'COATING',title:'Lamination',text:'A BSW ecoTex line from Austria laminates both sides of the fabric in one pass.',imgs:[P+'lamination-2.webp',P+'lamination-1.webp',P+'lamination-3.webp',O+'bsw-lamination.webp'],specs:[['Line','1 × BSW ecoTex 1600L'],['Origin','Austria'],['Capability','Double-sided lamination in a single pass']]},
+  {kind:'PRINTING',title:'Flexographic Printing',text:'Two six-colour roll-to-roll presses with corona treatment for sharp print and strong ink adhesion.',imgs:[P+'printing-1.webp',O+'bsw-printing.webp'],specs:[['Presses','2 × BSW Servotec 850'],['Colours','6, roll-to-roll'],['Repeat length','50–120 cm'],['Inks','Solvent-based flexographic'],['Plates','Photopolymer and rubber stereos to your artwork']]},
+  {kind:'CONVERSION',title:'Conversion & Finishing',text:'Turns printed fabric into ready-to-fill sacks, then bales them for dispatch.',imgs:[P+'printing-2.webp',O+'bsw-convertex.webp'],specs:[['Convertex','Block-bottom sacks for cement, flour and more'],['Slittex & Cuttex','Patch making for block-bottom sacks'],['Auto cutting','For stitched bags'],['Baling','Hydraulic baling press']]},
+  {kind:'UTILITIES',title:'Utilities',text:'Dedicated power, compressed air and chilled water keep production running around the clock.',imgs:[P+'util-generators.webp',P+'util-chillers.webp',P+'util-compressor.webp',P+'util-panels.webp'],specs:[['Power','Diesel generators and electrical control panels'],['Cooling','Industrial chillers for the quench tanks'],['Air','Industrial air compressors']]}
 ];
 const INDS=[
- ['Rice','Built to international quality standards, our rice bags make us one of the most prominent rice packaging manufacturers in Nigeria and across Africa. We print unique designs in vibrant colours, run high-capacity machinery for bulk orders, and offer standard sizes that can be customised to your needs.'],
- ['Food Grain & Cereal','Consumers prefer well-packaged grains and cereals. Our packaging is fit for purpose and tough enough to protect your product through transport, stacking and retail, all the way to the consumer\'s kitchen. Our packaging experts will help you create a product-specific solution that boosts your market presence.'],
- ['Animal Feed','We offer a broad portfolio of packaging for livestock feed and pet food, held to the same standards as our food-grade division. Good Manufacturing Practice (GMP) is applied at every stage, and we make packaging for both dry and liquid products in the sizes you need.'],
- ['Beverage','Our flexible laminates combine bright, eye-catching designs with barrier protection that preserves shelf life, so your brand stands out on the supermarket shelf. Whatever your pack size, volume or technical needs, we offer a turnkey service from concept to commercialisation, on time and within budget.'],
- ['Detergent','Our detergent packs use inks that stay stable in caustic conditions and keep their brilliant colours, printed by high-end multi-colour rotogravure. The packs are moisture-proof, heat-sealable and leak-proof, so the contents never absorb moisture or cake.'],
- ['Alcohol','Alcohol packaging has very strict quality and food-safety requirements. We carefully select every film, ink and adhesive so the pack withstands aggressive alcohol content and preserves taste and flavour. Our packs are barrier- and odour-proof, block UV light and offer excellent puncture resistance and seal integrity.'],
- ['Tomato Paste','Tomato paste is filled at high temperatures to keep it aseptic. Our laminates are made from high-grade polymers bonded with special performance adhesives, so they withstand hot filling and keep a strong barrier against microbes for a satisfying shelf life.'],
- ['Noodles & Pasta','We offer excellent barrier structures that give dry pasta and noodles a long shelf life, protecting them from moisture and odour. Our high-definition rotogravure printing makes your colours and designs crisp and appealing, in matte or gloss finishes.'],
- ['Milk Powder','Milk powder packaging must meet strict hygiene, quality and food-safety requirements. Our modern technology and carefully chosen materials keep the product\'s original taste, flavour and freshness until it is consumed.']
+ ['Rice','BOPP-printed and laminated rice bags that protect the grain and showcase your brand on the shelf, in standard and custom sizes.'],
+ ['Sugar','Strong woven sacks that keep sugar clean and dry through storage and distribution. Lined options are available.'],
+ ['Wheat, Flour & Semolina','Bags for flour mills, from 10 kg semolina packs to 50 kg flour sacks, plus block-bottom sacks for clean filling and stacking.'],
+ ['Fertiliser','50 kg bags with inner liners that protect fertiliser from moisture. They are printed with nutrient content, handling and storage instructions.'],
+ ['Cement','Block-bottom valve sacks from our BSW Convertex line, built to stack neatly and survive tough handling.'],
+ ['Detergent','Printed woven bags and bale bags that carry detergent brands safely from factory to market.'],
+ ['Cocoa & Agriculture','Woven sacks for cocoa and other agricultural produce, made to your size, mesh and print.'],
+ ['Industrial Products','Laminated or plain woven sacks and fabric for a wide range of industrial goods.']
 ];
+const SAMPLES=[[P+'bag-rice-bopp.webp','BOPP RICE BAGS'],[P+'bag-semolina.webp','SEMOLINA & FLOUR'],[P+'bag-fertiliser-wacot.webp','NPK FERTILISER'],[P+'bag-detergent.webp','DETERGENT'],[P+'bag-flour.webp','FLOUR BAGS'],[P+'bag-fertiliser-liner.webp','WITH INNER LINER'],[P+'bag-fertiliser-magic.webp','PRINTED NPK'],[P+'bag-detergent-2.webp','DETERGENT BALE BAGS'],[P+'bag-fertiliser-fgn.webp','FERTILISER'],[P+'bag-fertiliser-golden.webp','NPK 20:10:10'],[P+'bag-fertiliser-albarka.webp','NPK 15:15:15'],[P+'bag-fertiliser-magic-2.webp','FERTILISER']];
 
 /* ---------- theme toggle (circular reveal where supported) ---------- */
 $('#themeBtn').addEventListener('click',e=>{
@@ -814,36 +854,34 @@ $('#themeBtn').addEventListener('click',e=>{
   addEventListener('load',()=>setTimeout(done,300));setTimeout(done,2500);
 })();
 
-/* ---------- header: scrolled / hide on scroll down, progress, back to top ---------- */
-let lastY=0;
-const ring=$('#ring');
+/* ---------- header, progress, back to top, active nav ---------- */
+let lastY=0;const ring=$('#ring');
 addEventListener('scroll',()=>{
   const y=scrollY,h=document.documentElement.scrollHeight-innerHeight,p=h?y/h:0;
   $('#top').classList.toggle('scrolled',y>30);
   $('#top').classList.toggle('hide',y>lastY&&y>500&&!$('#links').classList.contains('open'));lastY=y;
   $('#progress').style.width=p*100+'%';
   $('#totop').classList.toggle('show',y>700);ring.style.strokeDashoffset=150-150*p;
-  /* active nav */
   let cur='';$$('main section[id]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});
   $$('.nav-links a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
 },{passive:true});
 $('#totop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
-
-/* mobile menu */
 $('#menu').onclick=()=>$('#links').classList.toggle('open');
 $$('#links a').forEach(a=>a.addEventListener('click',()=>$('#links').classList.remove('open')));
 
 /* ---------- typing ---------- */
-const words=['flexible laminates.','woven sacks.','printed pouches.','FIBC bulk bags.','greenhouse films.','recycled granules.'];
+const words=['BOPP printed rice bags.','fertiliser bags with liners.','flour & semolina bags.','block-bottom cement sacks.','detergent bags.','laminated woven sacks.'];
 let wi=0,ci=0,del=false;const tEl=$('#typed');
 (function type(){const w=words[wi];tEl.textContent=w.slice(0,ci);
   if(!del&&ci<w.length)ci++;else if(del&&ci>0)ci--;else if(!del){del=true;return setTimeout(type,1500)}else{del=false;wi=(wi+1)%words.length}
   setTimeout(type,del?35:75)})();
 
-/* ---------- clients marquee ---------- */
+/* ---------- years in business ---------- */
+(function(){const d=new Date(),y=d.getFullYear()-2013-(d.getMonth()<5?1:0);$('#yrs').textContent=y})();
+
+/* ---------- customers marquee ---------- */
 const chip=([f,n])=>`<div class="logo-chip" title="${n}"><img src="assets/clients/${f}.jpg" alt="${n}" loading="lazy"></div>`;
-const half=Math.ceil(CLIENTS.length/2),a1=CLIENTS.slice(0,half),a2=CLIENTS.slice(half);
-$('#t1').innerHTML=[...a1,...a1].map(chip).join('');$('#t2').innerHTML=[...a2,...a2].map(chip).join('');
+$('#t1').innerHTML=[...CLIENTS,...CLIENTS,...CLIENTS,...CLIENTS].map(chip).join('');
 
 /* ---------- products tabs ---------- */
 const tabs=$('#tabs'),pill=$('#pill'),grid=$('#grid');
@@ -854,33 +892,42 @@ function showCat(i){
   if(tabs.scrollWidth>tabs.clientWidth)tabs.scrollTo({left:b.offsetLeft-(tabs.clientWidth-b.offsetWidth)/2,behavior:'smooth'});
   $('#catDesc').textContent=CATS[i].desc;
   grid.innerHTML=CATS[i].items.map(([n,img],k)=>`<div class="prod" style="animation-delay:${k*70}ms">
-    ${img?`<div class="pi"><img src="assets/img/${img}.webp" alt="${n}" loading="lazy"></div>`:`<div class="pi noimg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L5 13M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7l-1.2-2.1M14 16l-3 3 3 3M8.3 13.6 7.2 9.5 3.1 10.6M9.3 5.7a1.8 1.8 0 0 1 3.1 0l4.1 7M20 13l-1.1 4.1-4.1-1.1"/></svg></div>`}
+    <div class="pi"><img src="${img}" alt="${n}" loading="lazy"></div>
     <a class="pq" href="#contact" aria-label="Request a quote for ${n}">→</a>
     <div class="pt"><small>${CATS[i].name}</small><h4>${n}</h4></div></div>`).join('');
 }
-showCat(0);addEventListener('resize',()=>showCat([...$$('.tab')].findIndex(b=>b.classList.contains('on'))));
+showCat(0);addEventListener('resize',()=>showCat($$('.tab').findIndex(b=>b.classList.contains('on'))));
 $$('[data-tab]').forEach(a=>a.addEventListener('click',()=>showCat(+a.dataset.tab)));
 
-/* ---------- facilities filter ---------- */
-$$('.fg').forEach(b=>b.onclick=()=>{
-  $$('.fg').forEach(x=>x.classList.toggle('on',x===b));
-  $$('.fac').forEach(f=>f.classList.toggle('dim',b.dataset.g!=='all'&&f.dataset.g!==b.dataset.g));
-});
+/* ---------- facilities with photo switcher ---------- */
+$('#facs').innerHTML=FACS.map((f,fi)=>`<article class="fac reveal tilt">
+  <div class="fi">${f.imgs.map((s,k)=>`<img src="${s}" alt="${f.title} photo ${k+1}" loading="lazy" class="${k?'':'on'}">`).join('')}<span class="kind">${f.kind}</span></div>
+  ${f.imgs.length>1?`<div class="thumbs">${f.imgs.map((s,k)=>`<button class="${k?'':'on'}" data-f="${fi}" data-k="${k}" aria-label="Show ${f.title} photo ${k+1}"><img src="${s}" alt="" loading="lazy"></button>`).join('')}</div>`:''}
+  <div class="fb"><h4>${f.title}</h4><p>${f.text}</p><table>${f.specs.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table></div></article>`).join('');
+$$('.thumbs button').forEach(b=>b.onclick=()=>{const card=b.closest('.fac'),k=+b.dataset.k;
+  card.querySelectorAll('.fi img').forEach((im,j)=>im.classList.toggle('on',j===k));card.querySelectorAll('.thumbs button').forEach((t,j)=>t.classList.toggle('on',j===k))});
+/* auto-cycle photos while a card is on screen */
+if(!reduce)setInterval(()=>$$('.fac').forEach(card=>{const r=card.getBoundingClientRect();if(r.top>innerHeight||r.bottom<0||card.matches(':hover'))return;
+  const bs=[...card.querySelectorAll('.thumbs button')];if(!bs.length)return;const k=bs.findIndex(x=>x.classList.contains('on'));bs[(k+1)%bs.length].click()}),3500);
 
 /* ---------- industries accordion ---------- */
 $('#inds').innerHTML=INDS.map(([n,t],i)=>`<div class="ind reveal${i===0?' open':''}"><button aria-expanded="${i===0}"><span class="n">${String(i+1).padStart(2,'0')}</span><b>${n}</b><span class="pl">+</span></button><div class="body"><div><p>${t}</p></div></div></div>`).join('');
 $$('.ind button').forEach(b=>b.onclick=()=>{const d=b.parentElement,o=!d.classList.contains('open');d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
 
+/* ---------- samples wall + lightbox ---------- */
+$('#samples').innerHTML=SAMPLES.map(([s,c])=>`<figure class="sample reveal" data-src="${s}" data-cap="${c}"><img src="${s}" alt="Printed woven sack sample: ${c.toLowerCase()}" loading="lazy"><span>${c}</span></figure>`).join('');
+const lb=$('#lb');
+$$('.sample').forEach(f=>f.onclick=()=>{$('#lbImg').src=f.dataset.src;$('#lbImg').alt=f.dataset.cap;$('#lbCap').textContent=f.dataset.cap;lb.classList.add('open')});
+lb.onclick=()=>lb.classList.remove('open');addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+
 /* ---------- reveal on scroll + counters ---------- */
 function show(el){
   if(el.classList.contains('in'))return;el.classList.add('in');io.unobserve(el);
-  el.querySelectorAll('[data-count]').forEach(c=>{const end=+c.dataset.count,suf=c.dataset.suffix||'';let t0;
-    const step=t=>{t0??=t;const p=Math.min((t-t0)/1800,1);c.textContent=Math.round(end*(1-Math.pow(1-p,4)))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+  el.querySelectorAll('[data-count]').forEach(c=>{const end=+c.dataset.count,suf=c.dataset.suffix||'',from=end>1900?end-40:0;let t0;
+    const step=t=>{t0??=t;const p=Math.min((t-t0)/1800,1);c.textContent=Math.round(from+(end-from)*(1-Math.pow(1-p,4)))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
 }
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)show(e.target)}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-const observeAll=()=>$$('.reveal:not(.in),.eyebrow:not(.in)').forEach((el,i)=>{if(!el.style.transitionDelay)el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
-observeAll();
-/* fallback: after any scroll stops, reveal everything already scrolled past */
+$$('.reveal,.eyebrow').forEach((el,i)=>{if(!el.style.transitionDelay)el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
 let rvT;addEventListener('scroll',()=>{clearTimeout(rvT);rvT=setTimeout(()=>$$('.reveal:not(.in),.eyebrow:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)show(el)}),150)},{passive:true});
 
 /* ---------- pointer effects (desktop only) ---------- */
@@ -890,17 +937,15 @@ if(matchMedia('(hover:hover)').matches&&!reduce){
   (function loop(){cx+=(mx-cx)*.12;cy+=(my-cy)*.12;cg.style.left=cx+'px';cg.style.top=cy+'px';
     const cw=$('#cubeWrap');if(cw){const rx=(my/innerHeight-.5)*-20,ry=(mx/innerWidth-.5)*30;cw.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`}
     requestAnimationFrame(loop)})();
-  /* magnetic buttons */
   $$('.magnetic').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
-  /* 3D tilt cards */
-  $$('.tilt,.vm-card,.co').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${y*-7}deg) rotateY(${x*7}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+  $$('.tilt,.vm-card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${y*-6}deg) rotateY(${x*6}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
 }
 
-/* ---------- contact form → opens email app with the request ---------- */
+/* ---------- contact form → opens email app ---------- */
 $('#form').addEventListener('submit',e=>{
   e.preventDefault();const v=id=>$('#'+id).value.trim();
-  const body=`Name: ${v('fn')}\nEmail: ${v('em')}\nCompany: ${v('co')}\nPhone: ${v('ph')}\nProduct interest: ${v('pr')}\n\n${v('msg')}`;
-  location.href=`mailto:info@premierpolypacks.com?subject=${encodeURIComponent('Quote request - '+(v('co')||v('fn')))}&body=${encodeURIComponent(body)}`;
+  const body=`Name: ${v('fn')}\nEmail: ${v('em')}\nCompany: ${v('co')}\nPhone: ${v('ph')}\nSack type: ${v('pr')}\nQuantity: ${v('qty')}\n\n${v('msg')}`;
+  location.href=`mailto:info@premierpolypacks.com?subject=${encodeURIComponent('Woven sack quote request - '+(v('co')||v('fn')))}&body=${encodeURIComponent(body)}`;
   $('#ok').style.display='block';
 });
 $('#yr').textContent=new Date().getFullYear();
