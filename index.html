@@ -541,6 +541,46 @@
     .facts small,.hud small,.logo small,.stat .l{font-size:11px}
     .fac .fi{height:210px}
   }
+
+  .av-badge b span{display:inline;font:inherit;letter-spacing:inherit;color:inherit;margin:0;opacity:1;text-transform:none}
+  /* ===== premium motion layer ===== */
+  /* headings rise out of a mask */
+  h2.reveal{clip-path:inset(0 0 100% 0);transform:translateY(48px);transition:clip-path 1.15s var(--ease),transform 1.15s var(--ease),opacity .7s}
+  h2.reveal.in{clip-path:inset(-25% -6% -30% -6%);transform:none}
+  /* image curtains */
+  .team-photo.reveal{clip-path:inset(14% 14% 14% 14% round 48px);transform:none;transition:clip-path 1.5s var(--ease),opacity .8s}
+  .team-photo.reveal.in{clip-path:inset(-80px round 0)}
+  .fac .fi{clip-path:inset(0 0 100% 0);transition:clip-path 1.2s var(--ease) .15s}
+  .fac.in .fi{clip-path:inset(0)}
+  .fac:not(.in) .fi img{transform:scale(1.25)}
+  .av-img{clip-path:inset(0 100% 0 0 round var(--r));transition:clip-path 1.3s var(--ease)}
+  .about-visual.in .av-img{clip-path:inset(0 0 0 0 round var(--r))}
+  .about-visual.in .av-2{transition-delay:.35s}
+  /* scroll parallax (transform set from JS via --py) */
+  .par{transform:translate3d(0,var(--py,0px),0) scale(1.14)!important;transition:none!important;will-change:transform}
+  /* kinetic type band */
+  .kinetic{position:relative;z-index:2;overflow:hidden;padding:30px 0 10px;border-block:1px solid var(--line);background:color-mix(in srgb,var(--bg2) 40%,transparent)}
+  .krow{display:flex;white-space:nowrap;font-weight:800;font-size:clamp(46px,8.5vw,128px);line-height:1.05;letter-spacing:-.035em;will-change:transform}
+  .krow span{padding-right:.35em}
+  .krow i{font-style:normal;color:var(--g);font-size:.45em;vertical-align:middle;padding:0 .5em}
+  .krow.outline{color:transparent;-webkit-text-stroke:1.4px color-mix(in srgb,var(--text) 35%,transparent)}
+  .krow.outline i{-webkit-text-stroke:0;color:var(--i,#4f46e5)}
+  /* cursor spotlight on cards */
+  .spot{background-image:radial-gradient(420px circle at var(--mx,-500px) var(--my,-500px),color-mix(in srgb,var(--g) 13%,transparent),transparent 45%)}
+  .spot:hover{border-color:var(--line-hi)}
+  /* footer wordmark */
+  .wm{font-weight:800;font-size:clamp(64px,15.5vw,250px);letter-spacing:-.05em;line-height:.85;text-align:center;margin:40px 0 -10px;user-select:none;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.2px var(--line-hi);background:var(--grad) no-repeat 0 0/0% 100%;-webkit-background-clip:text;background-clip:text;transition:background-size 2.4s var(--ease)}
+  .wm.in{background-size:100% 100%}
+  /* primary buttons: slow ambient sheen */
+  .btn-primary::before{content:"";position:absolute;inset:0;border-radius:inherit;background:conic-gradient(from var(--ang,0deg),transparent 70%,rgba(255,255,255,.55),transparent 85%);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;padding:1.5px;animation:spin 4s linear infinite;pointer-events:none}
+  @property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+  @keyframes spin{to{--ang:360deg}}
+  @media (max-width:640px){.kinetic{padding:18px 0 6px}.krow.outline{-webkit-text-stroke-width:1px}.wm{margin-top:28px}}
+  @media (prefers-reduced-motion:reduce){
+    h2.reveal,.team-photo.reveal,.fac .fi,.av-img{clip-path:none!important}
+    .fac .fi img{transform:none!important}.par{transform:none!important}
+    .btn-primary::before{animation:none;display:none}.wm{background-size:100% 100%}
+  }
 </style>
 </head>
 <body>
@@ -685,6 +725,12 @@
     </div>
   </section>
 
+  <!-- ================= KINETIC BAND ================= -->
+  <div class="kinetic" aria-hidden="true">
+    <div class="krow" data-k="1"><span>WOVEN<i>✦</i>LAMINATED<i>✦</i>PRINTED<i>✦</i>CONVERTED<i>✦</i>BALED<i>✦</i></span><span>WOVEN<i>✦</i>LAMINATED<i>✦</i>PRINTED<i>✦</i>CONVERTED<i>✦</i>BALED<i>✦</i></span><span>WOVEN<i>✦</i>LAMINATED<i>✦</i>PRINTED<i>✦</i>CONVERTED<i>✦</i>BALED<i>✦</i></span></div>
+    <div class="krow outline" data-k="-1"><span>MADE IN LAGOS<i>●</i>84 LOOMS<i>●</i>24 HOURS<i>●</i>SINCE 2013<i>●</i></span><span>MADE IN LAGOS<i>●</i>84 LOOMS<i>●</i>24 HOURS<i>●</i>SINCE 2013<i>●</i></span><span>MADE IN LAGOS<i>●</i>84 LOOMS<i>●</i>24 HOURS<i>●</i>SINCE 2013<i>●</i></span></div>
+  </div>
+
   <!-- ================= FACILITIES ================= -->
   <section id="facilities">
     <div class="fac-head">
@@ -799,6 +845,7 @@
     <span><span class="flag"><i></i><i></i><i></i></span>© <span id="yr"></span> Polypack Global Industries Limited. All rights reserved.</span>
     <span>Proudly made in Nigeria</span>
   </div>
+  <div class="wm" aria-hidden="true">POLYPACK</div>
 </footer>
 
 <div class="lightbox" id="lb" role="dialog" aria-label="Enlarged sample"><div><img id="lbImg" alt=""><p id="lbCap"></p></div></div>
@@ -948,6 +995,31 @@ if(matchMedia('(hover:hover)').matches&&!reduce){
   $$('.magnetic').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
   $$('.tilt,.vm-card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${y*-6}deg) rotateY(${x*6}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
 }
+
+/* ---------- premium motion: parallax, kinetic band, spotlight, wordmark ---------- */
+(function(){
+  if(reduce){$$('.wm').forEach(w=>w.classList.add('in'));return}
+  const wm=$('.wm');if(wm){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){wm.classList.add('in');o.disconnect()}}),{threshold:.3});o.observe(wm)}
+  const pars=[['.team-photo img',.12],['.av-1 img',.1],['.av-2 img',-.08]].flatMap(([q,sp])=>$$(q).map(el=>{el.classList.add('par');return [el,sp]}));
+  const rows=$$('.krow'),band=$('.kinetic');let lastS=scrollY,vel=0,ticking=false;
+  const frame=()=>{ticking=false;const vh=innerHeight,y=scrollY;
+    vel+=((y-lastS)-vel)*.2;lastS=y;
+    pars.forEach(([el,sp])=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;
+      const c=(r.top+r.height/2-vh/2);el.style.setProperty('--py',(c*sp).toFixed(1)+'px')});
+    if(band){const r=band.getBoundingClientRect();if(r.bottom>-100&&r.top<vh+100){const base=(vh-r.top)*.45,sk=Math.max(-8,Math.min(8,vel*.25));
+      rows.forEach(row=>{const d=+row.dataset.k,w=row.scrollWidth/3;let x=(d>0?-base:base-w)%w;if(x>0)x-=w;row.style.transform=`translate3d(${x}px,0,0) skewX(${(-sk*d).toFixed(2)}deg)`})}}
+    if(Math.abs(vel)>.3)req()};
+  const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
+  addEventListener('scroll',req,{passive:true});addEventListener('resize',req);req();
+  if(matchMedia('(hover:hover)').matches){
+    const hosts=()=>$$('.fac,.vm-card,.val,.facts>div,.ind,.hb,.stat,.prod');
+    const bind=el=>{if(el.dataset.spot)return;el.dataset.spot=1;el.classList.add('spot');
+      el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')});
+      el.addEventListener('pointerleave',()=>{el.style.setProperty('--mx','-500px')})};
+    hosts().forEach(bind);
+    new MutationObserver(()=>hosts().forEach(bind)).observe($('#products'),{childList:true,subtree:true});
+  }
+})();
 
 /* ---------- contact form → opens email app ---------- */
 $('#form').addEventListener('submit',e=>{
