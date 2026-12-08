@@ -245,6 +245,12 @@
   .md .sig span{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--g)}
   .md .sig i{width:40px;height:2px;background:var(--grad)}
 
+.mgmt{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:40px}
+  .mgmt-img{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--card-shadow)}
+  .mgmt-img img{width:100%;height:100%;object-fit:cover;filter:var(--img-filter);transition:transform 1.2s var(--ease)}
+  .mgmt-img:hover img{transform:scale(1.05)}
+  .mgmt p{color:var(--muted);margin-top:12px}
+  @media (max-width:980px){.mgmt{grid-template-columns:1fr}}
   /* products */
   .tabs{display:inline-flex;gap:6px;padding:6px;border-radius:999px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(8px);margin-top:40px;flex-wrap:wrap;position:relative}
   .tab{padding:10px 20px;border-radius:999px;border:none;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;cursor:pointer;position:relative;z-index:1;transition:color .3s}
@@ -552,6 +558,15 @@
         <div class="sig"><i></i><div><b>Asoke Kumar Das</b><span>MANAGING DIRECTOR</span></div></div>
       </div>
     </div>
+    <div class="mgmt" id="management">
+      <div class="mgmt-img reveal left"><img src="assets/img/premier-polypack-director-board.webp" alt="Premier management team in a board meeting" loading="lazy"></div>
+      <div>
+        <div class="eyebrow reveal">Management</div>
+        <h2 class="reveal">Diverse perspectives, <span class="grad-text">shared values.</span></h2>
+        <p class="reveal">Our management team brings diverse perspectives, skills and expertise that drive the company's success. The team has deep knowledge of the business and the key risks it faces.</p>
+        <p class="reveal">They also mentor our managers in creating and growing value, while upholding our firm commitment to ethics and values.</p>
+      </div>
+    </div>
   </section>
 
   <!-- ================= PRODUCTS ================= -->
@@ -654,8 +669,8 @@
       <p class="sub reveal">Our packaging is environmentally safe, with world-class solutions that include sustainable waste management.</p>
     </div>
     <div class="eco">
-      <div class="eco-card reveal"><div class="ei"><img src="assets/img/environmental-sustainability-in-packaging-industry.webp" alt="Hands holding a globe" loading="lazy"></div><div class="eb"><h4>Environmental</h4><p>We work to cut waste and run full life-cycle assessments to understand each product's environmental impact, not just what it's made of.</p></div></div>
-      <div class="eco-card reveal"><div class="ei"><img src="assets/img/social-sustainability-in-packaging-industry.webp" alt="Two hands holding a heart" loading="lazy"></div><div class="eb"><h4>Social</h4><p>We regularly review how we engage with workers, suppliers, customers and the local community, guided by cost, sustainability, performance and sortability.</p></div></div>
+      <div class="eco-card reveal"><div class="ei"><img src="assets/img/environmental-sustainability-in-packaging-industry.webp" alt="Hands holding a globe" loading="lazy"></div><div class="eb"><h4>Environmental</h4><p>We are committed to reducing waste. We run full life-cycle assessments to understand each product's environmental impact, not just what it is made of.</p></div></div>
+      <div class="eco-card reveal"><div class="ei"><img src="assets/img/social-sustainability-in-packaging-industry.webp" alt="Two hands holding a heart" loading="lazy"></div><div class="eb"><h4>Social</h4><p>We regularly review how we engage with workers, suppliers, customers and the local community. We weigh four factors in sustainable packaging: cost, sustainability, performance and sortability.</p></div></div>
       <div class="eco-card reveal"><div class="ei"><img src="assets/img/pe-roll-new.webp" alt="Recyclable film rolls" loading="lazy"></div><div class="eb"><h4>Circular Recycling</h4><p>Production waste is regranulated and fed back into production. Post-consumer plastic is recycled into food-contact-compliant pellets.</p></div></div>
     </div>
     <div class="policies">
@@ -713,7 +728,7 @@
       <a href="#" class="logo" style="margin-bottom:16px"><span class="logo-badge"><img src="assets/img/premier-polypack-icon-192x192.png" alt=""></span><span style="color:var(--text)">PREMIER<small>PACKAGING GROUP</small></span></a>
       <p>Premier Global Packaging Limited &amp; Premier Polymer Packaging Limited. A leading packaging solution provider in Nigeria and West Africa.</p>
     </div>
-    <div><h5>COMPANY</h5><a href="#about">About Us</a><a href="#about">Vision &amp; Mission</a><a href="#quality">Certification</a><a href="#sustainability">Company Policy</a></div>
+    <div><h5>COMPANY</h5><a href="#about">About Us</a><a href="#about">Vision &amp; Mission</a><a href="#management">Management</a><a href="#quality">Certification</a><a href="#sustainability">Company Policy</a></div>
     <div><h5>PRODUCTS</h5><a href="#products" data-tab="0">Flexible Laminates</a><a href="#products" data-tab="1">Woven Sack</a><a href="#products" data-tab="2">Protected Cultivation</a><a href="#products" data-tab="3">Recycled Granule</a></div>
     <div><h5>FACILITIES</h5><a href="#facilities">Flexible</a><a href="#facilities">Woven Sack</a><a href="#facilities">Recycling</a><a href="#quality">Quality Assurance</a></div>
     <div><h5>CONTACT</h5><p>Plot 1, Block A, Gbagada Industrial Estate, Lagos</p><a href="tel:+2348051111213">+234 805 111 1213</a><a href="mailto:info@premierpolypacks.com">info@premierpolypacks.com</a></div>
@@ -739,15 +754,15 @@ const CATS=[
   {name:'Recycled Granule',desc:'High-quality granules recycled from production waste, closing the loop on plastic packaging.',items:[['PE / BOPP / PET Recycled Granules',null],['PP Recycled Granules',null]]}
 ];
 const INDS=[
- ['Rice','With international quality standards, we are one of the most prominent makers of rice packaging bags in Nigeria and across Africa. We print unique designs in vibrant colours, run high-capacity machinery for bulk orders, and make standard sizes that can be customised.'],
- ['Food Grain & Cereal','Packaging that is fit for purpose and tough enough to protect grains and cereals through transport, stacking and retail, all the way to the consumer\'s kitchen. Our experts help you build packaging that boosts your market presence.'],
- ['Animal Feed','A broad portfolio for livestock and pet food, held to the same standards as our food-grade division. We have Good Manufacturing Practice at every stage and make packaging for both dry and liquid products.'],
- ['Beverage','Bright, eye-catching flexible laminates that stand out on supermarket shelves and protect shelf life. We offer a turnkey service, from concept to commercialisation, on time and within budget.'],
- ['Detergent','Ink that stays stable in caustic environments and keeps its colour, with multi-colour rotogravure print. Our packs are moisture-proof, heat-sealable and leak-proof, so contents don\'t cake.'],
- ['Alcohol','Barrier and odour-proof, anti-UV packaging with strong puncture resistance and seal integrity, made with carefully selected films, inks and adhesives to stand up to aggressive alcohol content.'],
- ['Tomato Paste','Laminates made with high-grade polymers and special performance adhesives that withstand high-temperature aseptic filling while keeping out microbes.'],
- ['Noodles & Pasta','Strong barrier structures for long shelf life, protecting against moisture and odour, with crisp HD rotogravure print in matte or gloss.'],
- ['Milk Powder','Packaging that meets strict hygiene, quality and food-safety requirements, preserving the original taste, flavour and freshness until consumption.']
+ ['Rice','Built to international quality standards, our rice bags make us one of the most prominent rice packaging manufacturers in Nigeria and across Africa. We print unique designs in vibrant colours, run high-capacity machinery for bulk orders, and offer standard sizes that can be customised to your needs.'],
+ ['Food Grain & Cereal','Consumers prefer well-packaged grains and cereals. Our packaging is fit for purpose and tough enough to protect your product through transport, stacking and retail, all the way to the consumer\'s kitchen. Our packaging experts will help you create a product-specific solution that boosts your market presence.'],
+ ['Animal Feed','We offer a broad portfolio of packaging for livestock feed and pet food, held to the same standards as our food-grade division. Good Manufacturing Practice (GMP) is applied at every stage, and we make packaging for both dry and liquid products in the sizes you need.'],
+ ['Beverage','Our flexible laminates combine bright, eye-catching designs with barrier protection that preserves shelf life, so your brand stands out on the supermarket shelf. Whatever your pack size, volume or technical needs, we offer a turnkey service from concept to commercialisation, on time and within budget.'],
+ ['Detergent','Our detergent packs use inks that stay stable in caustic conditions and keep their brilliant colours, printed by high-end multi-colour rotogravure. The packs are moisture-proof, heat-sealable and leak-proof, so the contents never absorb moisture or cake.'],
+ ['Alcohol','Alcohol packaging has very strict quality and food-safety requirements. We carefully select every film, ink and adhesive so the pack withstands aggressive alcohol content and preserves taste and flavour. Our packs are barrier- and odour-proof, block UV light and offer excellent puncture resistance and seal integrity.'],
+ ['Tomato Paste','Tomato paste is filled at high temperatures to keep it aseptic. Our laminates are made from high-grade polymers bonded with special performance adhesives, so they withstand hot filling and keep a strong barrier against microbes for a satisfying shelf life.'],
+ ['Noodles & Pasta','We offer excellent barrier structures that give dry pasta and noodles a long shelf life, protecting them from moisture and odour. Our high-definition rotogravure printing makes your colours and designs crisp and appealing, in matte or gloss finishes.'],
+ ['Milk Powder','Milk powder packaging must meet strict hygiene, quality and food-safety requirements. Our modern technology and carefully chosen materials keep the product\'s original taste, flavour and freshness until it is consumed.']
 ];
 
 /* ---------- theme toggle (circular reveal where supported) ---------- */
