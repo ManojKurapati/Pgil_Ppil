@@ -116,7 +116,7 @@
   .menu-btn{display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;width:44px;height:44px;font-size:18px;cursor:pointer}
 
   /* ---------- hero ---------- */
-  .hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;max-width:1280px;margin:auto;padding:140px 28px 70px}
+  .hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;max-width:1280px;margin:auto;padding:140px 28px 70px}
   .tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;color:var(--g);border:1px solid var(--line-hi);padding:8px 15px;border-radius:999px;background:var(--panel);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
   .tag i{width:7px;height:7px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g);animation:pulse 1.6s infinite}
   @keyframes pulse{50%{opacity:.25}}
@@ -124,7 +124,9 @@
   h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
   h1 .w>span{display:inline-block;transform:translateY(110%);transition:transform 1s var(--ease)}
   .loaded h1 .w>span{transform:none}
-  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 6s linear infinite}
+  .tag .mb{display:none}
+  .grad-text:has(> .w){background:none;-webkit-text-fill-color:currentColor;animation:none}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;background-size:200% auto;animation:shine 6s linear infinite}
   @keyframes shine{to{background-position:200% center}}
   .lead{font-size:clamp(16px,1.35vw,19px);color:var(--muted);max-width:580px}
   .lead b{color:var(--text);font-weight:600}
@@ -528,6 +530,9 @@
     .team{grid-template-columns:1fr}
   }
   @media (max-width:640px){
+    .field input,.field select,.field textarea{font-size:16px}
+    .tag{letter-spacing:.12em;font-size:11px;padding:8px 14px;white-space:nowrap}
+    .tag .dk{display:none}.tag .mb{display:inline}
     .facts{grid-template-columns:1fr}
     .objectives{grid-template-columns:1fr}
     .samples{columns:2 140px;column-gap:10px}
@@ -576,7 +581,7 @@
   <!-- ================= HERO ================= -->
   <div class="hero" style="position:relative">
     <div>
-      <span class="tag fade-up"><i></i>WOVEN SACK MANUFACTURER · GBAGADA, LAGOS</span>
+      <span class="tag fade-up"><i></i><span>WOVEN SACK<span class="dk"> MANUFACTURER</span><span class="mb">S</span> · GBAGADA, LAGOS</span></span>
       <h1 id="h1">Strong woven sacks, <span class="grad-text">made in Nigeria</span> for West Africa.</h1>
       <p class="lead fade-up" style="transition-delay:.5s"><b>Polypack Global Industries Limited</b> makes high-quality polypropylene woven sacks for rice, flour, sugar, fertiliser, fish feed, cement, detergent and other agricultural and industrial products, on modern BSW (Austria) and Lohia production lines.</p>
       <div class="typed-wrap fade-up" style="transition-delay:.6s">&gt; we make <span class="typed" id="typed"></span></div>
@@ -850,7 +855,7 @@ $('#themeBtn').addEventListener('click',e=>{
 (function(){
   const h=$('#h1');let i=0;
   const wrap=node=>{[...node.childNodes].forEach(n=>{
-    if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const o=document.createElement('span');o.className='w';const s=document.createElement('span');s.textContent=w;s.style.transitionDelay=(.1+i++*.07)+'s';o.append(s);f.append(o)});n.replaceWith(f)}
+    if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const o=document.createElement('span');o.className='w';const s=document.createElement('span');s.textContent=w;if(n.parentElement.closest('.grad-text'))s.className='grad-text';s.style.transitionDelay=(.1+i++*.07)+'s';o.append(s);f.append(o)});n.replaceWith(f)}
     else wrap(n)})};
   wrap(h);
   const done=()=>{$('#loader').classList.add('done');document.body.classList.add('loaded')};
